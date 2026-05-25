@@ -1,0 +1,88 @@
+2026-05-25T22:24:49.590+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] c.e.s.Session09It211Bai5Application      : Starting Session09It211Bai5Application using Java 17.0.12 with PID 29352 (D:\RA_Java_WebServices\Session09_IT211_Bai5\build\classes\java\main started by h in D:\RA_Java_WebServices\Session09_IT211_Bai5)
+2026-05-25T22:24:49.592+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] c.e.s.Session09It211Bai5Application      : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T22:24:49.626+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25T22:24:49.626+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25T22:24:50.064+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T22:24:50.065+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-05-25T22:24:50.081+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 JDBC repository interfaces.
+2026-05-25T22:24:50.089+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T22:24:50.090+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T22:24:50.094+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 0 ms. Found 0 JPA repository interfaces.
+2026-05-25T22:24:50.409+07:00  WARN 29352 --- [Session09_IT211_Bai5] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-05-25T22:24:50.413+07:00  INFO 29352 --- [Session09_IT211_Bai5] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-05-25T22:24:50.423+07:00 ERROR 29352 --- [Session09_IT211_Bai5] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.context.ApplicationContextException: Unable to start web server
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:167) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:615) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.6.jar:4.0.6]
+	at com.example.session09_it211_bai5.Session09It211Bai5Application.main(Session09It211Bai5Application.java:10) ~[main/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52) ~[spring-boot-devtools-4.0.6.jar:4.0.6]
+Caused by: java.lang.IllegalStateException: SSL is enabled but no trust material is configured for the default host
+	at org.springframework.util.Assert.state(Assert.java:80) ~[spring-core-7.0.7.jar:7.0.7]
+	at org.springframework.boot.web.server.WebServerSslBundle$WebServerSslStoreBundle.<init>(WebServerSslBundle.java:212) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.web.server.WebServerSslBundle.createStoreBundle(WebServerSslBundle.java:151) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.web.server.WebServerSslBundle.get(WebServerSslBundle.java:144) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.web.server.AbstractConfigurableWebServerFactory.getSslBundle(AbstractConfigurableWebServerFactory.java:201) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.tomcat.TomcatWebServerFactory.customizeSsl(TomcatWebServerFactory.java:437) ~[spring-boot-tomcat-4.0.6.jar:4.0.6]
+	at org.springframework.boot.tomcat.TomcatWebServerFactory.customizeConnector(TomcatWebServerFactory.java:413) ~[spring-boot-tomcat-4.0.6.jar:4.0.6]
+	at org.springframework.boot.tomcat.TomcatWebServerFactory.createTomcat(TomcatWebServerFactory.java:383) ~[spring-boot-tomcat-4.0.6.jar:4.0.6]
+	at org.springframework.boot.tomcat.servlet.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:164) ~[spring-boot-tomcat-4.0.6.jar:4.0.6]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:190) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:164) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	... 13 common frames omitted
+
+2026-05-25T22:25:59.263+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] c.e.s.Session09It211Bai5Application      : Starting Session09It211Bai5Application using Java 17.0.12 with PID 27532 (D:\RA_Java_WebServices\Session09_IT211_Bai5\build\classes\java\main started by h in D:\RA_Java_WebServices\Session09_IT211_Bai5)
+2026-05-25T22:25:59.266+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] c.e.s.Session09It211Bai5Application      : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T22:25:59.292+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25T22:25:59.292+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25T22:25:59.641+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T22:25:59.642+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-05-25T22:25:59.652+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 JDBC repository interfaces.
+2026-05-25T22:25:59.661+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T22:25:59.661+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T22:25:59.665+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
+2026-05-25T22:25:59.962+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T22:25:59.971+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T22:25:59.971+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T22:25:59.999+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 707 ms
+2026-05-25T22:26:00.111+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T22:26:00.144+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25T22:26:00.422+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T22:26:00.443+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T22:26:00.648+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e317d4a
+2026-05-25T22:26:00.649+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T22:26:00.683+07:00  WARN 27532 --- [Session09_IT211_Bai5] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T22:26:00.696+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss05_bai5?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.7
+	Default catalog/schema: ss05_bai5/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T22:26:00.941+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T22:26:00.948+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T22:26:01.041+07:00  WARN 27532 --- [Session09_IT211_Bai5] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T22:26:01.365+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T22:26:01.369+07:00  INFO 27532 --- [Session09_IT211_Bai5] [restartedMain] c.e.s.Session09It211Bai5Application      : Started Session09It211Bai5Application in 2.384 seconds (process running for 2.79)
+2026-05-25T22:27:22.732+07:00  INFO 27532 --- [Session09_IT211_Bai5] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T22:27:22.836+07:00  INFO 27532 --- [Session09_IT211_Bai5] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T22:27:22.840+07:00  INFO 27532 --- [Session09_IT211_Bai5] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T22:27:22.842+07:00  INFO 27532 --- [Session09_IT211_Bai5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T22:27:22.848+07:00  INFO 27532 --- [Session09_IT211_Bai5] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
